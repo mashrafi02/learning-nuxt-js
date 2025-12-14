@@ -1,0 +1,1 @@
+export { default } from "file:///home/calldone/Desktop/Mashrafi-easital/NUXT/2-seo-metadata/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"
